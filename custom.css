@@ -1,0 +1,66 @@
+/* === تصميم WOWSlider بألوان مرسيدس === */
+
+/* حجم السلايدر */
+#wowslider-container1 {
+    width: 900px;          /* عرض السلايدر */
+    height: 480px;         /* ارتفاع السلايدر */
+    margin: 40px auto;     /* توسيط في الصفحة */
+    border-radius: 16px;   /* حواف مدورة */
+    box-shadow: 0 12px 30px rgba(0,0,0,0.35); /* ظل أنيق */
+    overflow: hidden;
+    position: relative;
+    background: #1c1c1c;   /* خلفية داكنة لإبراز الصور */
+  }
+  
+  /* الصور داخل السلايدر */
+  #wowslider-container1 .ws_images img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 16px;
+  }
+  
+  /* العناوين فوق الصور */
+  #wowslider-container1 .ws_titles {
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    color: #ffffff;                     /* نص أبيض */
+    background: rgba(0,0,0,0.5);        /* خلفية نصف شفافة */
+    padding: 10px 18px;
+    border-radius: 10px;
+    bottom: 25px;                       /* مسافة عن أسفل الصورة */
+    left: 20px;                         /* مسافة من اليسار */
+    right: auto;
+    max-width: 80%;
+  }
+  
+  /* النقاط (Bullets) */
+  #wowslider-container1 .ws_bullets div a span {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #ffffff;
+    opacity: 0.8;
+  }
+  
+  #wowslider-container1 .ws_bullets div a:hover span,
+  #wowslider-container1 .ws_bullets div a.ws_bullet_active span {
+    background: #c0c0c0;
+    opacity: 1;
+  }
+  
+  /* أزرار التنقل (اختياري) */
+  #wowslider-container1 .ws_prev,
+  #wowslider-container1 .ws_next {
+    background: rgba(0,0,0,0.5);
+    color: #fff;
+    border-radius: 50%;
+    padding: 12px;
+    font-size: 20px;
+  }
+  
+  #wowslider-container1 .ws_prev:hover,
+  #wowslider-container1 .ws_next:hover {
+    background: rgba(255,255,255,0.3);
+  }
+  
